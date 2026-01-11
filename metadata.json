@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Messenger",
+  "description": "A sleek, modern chat application powered by Gemini, featuring a messaging-style interface with thread management and real-time AI responses.",
+  "requestFramePermissions": []
+}
